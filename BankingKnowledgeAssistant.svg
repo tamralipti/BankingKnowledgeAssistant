@@ -1,0 +1,127 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1557.84 740.27" width="1557.84" height="740.27" id="m57b2d0__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--thick .m-path,.mercat .m-edge--thick{stroke-width:2.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m57b2d0__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m57b2d0__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m57b2d0__root .m-node .flowchart-divider,#m57b2d0__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#m57b2d0__root .m-group&gt;.m-shape{stroke:none}#m57b2d0__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#m57b2d0__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <style data-mercat-style="diagram">#m57b2d0__root .m-s0 .m-shape,#m57b2d0__root .m-s0 .m-path{fill:#f1f5f9;stroke:#64748b;stroke-width:2px}#m57b2d0__root .m-s0 .m-label,#m57b2d0__root .m-s0.m-label{fill:#0f172a}#m57b2d0__root .m-s1 .m-shape,#m57b2d0__root .m-s1 .m-path{fill:#dcfce7;stroke:#16a34a;stroke-width:2px}#m57b2d0__root .m-s1 .m-label,#m57b2d0__root .m-s1.m-label{fill:#14532d}#m57b2d0__root .m-s2 .m-shape,#m57b2d0__root .m-s2 .m-path{fill:#fef3c7;stroke:#d97706;stroke-width:2px}#m57b2d0__root .m-s2 .m-label,#m57b2d0__root .m-s2.m-label{fill:#78350f}#m57b2d0__root .m-s3 .m-shape,#m57b2d0__root .m-s3 .m-path{fill:#e2e8f0;stroke:#475569;stroke-width:2px}#m57b2d0__root .m-s3 .m-label,#m57b2d0__root .m-s3.m-label{fill:#1e293b}#m57b2d0__root .m-s4 .m-shape,#m57b2d0__root .m-s4 .m-path{fill:#fef08a;stroke:#986803;stroke-width:2px}#m57b2d0__root .m-s4 .m-label,#m57b2d0__root .m-s4.m-label{fill:#713f12}#m57b2d0__root .m-s5 .m-shape,#m57b2d0__root .m-s5 .m-path{fill:#e0e7ff;stroke:#4f46e5;stroke-width:2px}#m57b2d0__root .m-s5 .m-label,#m57b2d0__root .m-s5.m-label{fill:#1e1b4b}#m57b2d0__root.dark .m-s0 .m-shape,#m57b2d0__root.dark .m-s0 .m-path{fill:#273c50;stroke:#8996aa}#m57b2d0__root.dark .m-s0 .m-label,#m57b2d0__root.dark .m-s0.m-label{fill:#f1f1f1}#m57b2d0__root.dark .m-s1 .m-shape,#m57b2d0__root.dark .m-s1 .m-path{fill:#11642d;stroke:#28e26d}#m57b2d0__root.dark .m-s1 .m-label,#m57b2d0__root.dark .m-s1.m-label{fill:#f1f1f1}#m57b2d0__root.dark .m-s2 .m-shape,#m57b2d0__root.dark .m-s2 .m-path{fill:#67540a;stroke:#f99b2e}#m57b2d0__root.dark .m-s2 .m-label,#m57b2d0__root.dark .m-s2.m-label{fill:#f1f1f1}#m57b2d0__root.dark .m-s3 .m-shape,#m57b2d0__root.dark .m-s3 .m-path{fill:#25374e;stroke:#6a7d9a}#m57b2d0__root.dark .m-s3 .m-label,#m57b2d0__root.dark .m-s3.m-label{fill:#f1f1f1}#m57b2d0__root.dark .m-s4 .m-shape,#m57b2d0__root.dark .m-s4 .m-path{fill:#5f5408;stroke:#fbb41f}#m57b2d0__root.dark .m-s4 .m-label,#m57b2d0__root.dark .m-s4.m-label{fill:#f1f1f1}#m57b2d0__root.dark .m-s5 .m-shape,#m57b2d0__root.dark .m-s5 .m-path{fill:#091f6d;stroke:#7b74ec}#m57b2d0__root.dark .m-s5 .m-label,#m57b2d0__root.dark .m-s5.m-label{fill:#f1f1f1}</style>
+  <g class="mercat mercat-flowchart">
+    <defs>
+      <marker id="m57b2d0__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+      <marker id="m57b2d0__mk-arrow-s25" refX="12.2" refY="4.39" markerWidth="13.94" markerHeight="8.78" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 13.94 4.39 L 0 8.78 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="m-node m-group" id="m57b2d0__group__S1" data-role="container">
+        <rect x="29.94" y="28" width="547.01" height="121.8" rx="6" ry="6" class="m-shape"/>
+        <path d="M 29.94 34 Q 29.94 28, 35.94 28 L 570.96 28 Q 576.96 28, 576.96 34 L 576.96 56 L 29.94 56 Z" class="m-header"/>
+        <line x1="29.94" y1="56" x2="576.96" y2="56" class="flowchart-divider"/>
+        <rect x="29.94" y="28" width="547.01" height="121.8" rx="6" ry="6" class="m-frame"/>
+        <text x="41.94" y="42" class="m-label flowchart-subgraph-title t-group" text-anchor="start">1. Ingestion</text>
+      </g>
+      <g class="m-node m-group" id="m57b2d0__group__S2" data-role="container">
+        <rect x="704.79" y="20" width="296.08" height="397.4" rx="6" ry="6" class="m-shape"/>
+        <path d="M 704.79 26 Q 704.79 20, 710.79 20 L 994.87 20 Q 1000.87 20, 1000.87 26 L 1000.87 48 L 704.79 48 Z" class="m-header"/>
+        <line x1="704.79" y1="48" x2="1000.87" y2="48" class="flowchart-divider"/>
+        <rect x="704.79" y="20" width="296.08" height="397.4" rx="6" ry="6" class="m-frame"/>
+        <text x="716.79" y="34" class="m-label flowchart-subgraph-title t-group" text-anchor="start">2. Medallion Lakehouse Pipeline</text>
+      </g>
+      <g class="m-node m-group" id="m57b2d0__group__S3" data-role="container">
+        <rect x="1128.71" y="408.67" width="409.14" height="311.6" rx="6" ry="6" class="m-shape"/>
+        <path d="M 1128.71 414.67 Q 1128.71 408.67, 1134.71 408.67 L 1531.84 408.67 Q 1537.84 408.67, 1537.84 414.67 L 1537.84 436.67 L 1128.71 436.67 Z" class="m-header"/>
+        <line x1="1128.71" y1="436.67" x2="1537.84" y2="436.67" class="flowchart-divider"/>
+        <rect x="1128.71" y="408.67" width="409.14" height="311.6" rx="6" ry="6" class="m-frame"/>
+        <text x="1140.71" y="422.67" class="m-label flowchart-subgraph-title t-group" text-anchor="start">3. Vector &amp; AI Serving</text>
+      </g>
+      <g class="m-node m-group" id="m57b2d0__group__S4" data-role="container">
+        <rect x="20" y="529.74" width="211.05" height="121.8" rx="6" ry="6" class="m-shape"/>
+        <path d="M 20 535.74 Q 20 529.74, 26 529.74 L 225.05 529.74 Q 231.05 529.74, 231.05 535.74 L 231.05 557.74 L 20 557.74 Z" class="m-header"/>
+        <line x1="20" y1="557.74" x2="231.05" y2="557.74" class="flowchart-divider"/>
+        <rect x="20" y="529.74" width="211.05" height="121.8" rx="6" ry="6" class="m-frame"/>
+        <text x="32" y="543.74" class="m-label flowchart-subgraph-title t-group" text-anchor="start">4. User Interface</text>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__PDF__LAND__0" data-role="connector">
+        <path d="M 201.11 102.9 L 357.53 102.9" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--thick" id="m57b2d0__edge__LAND__BRONZE__0" data-role="connector">
+        <path d="M 556.96 102.9 L 765.55 102.9" class="m-path" marker-end="url(#m57b2d0__mk-arrow-s25)"/>
+      </g>
+      <g class="m-node m-edge m-edge--thick" id="m57b2d0__edge__GOLD__EMB__0" data-role="connector">
+        <path d="M 947.44 362.5 L 1030.87 362.5 Q 1036.87 362.5, 1036.87 368.5 L 1036.87 477.57 Q 1036.87 483.57, 1042.87 483.57 L 1146.96 483.57" class="m-path" marker-end="url(#m57b2d0__mk-arrow-s25)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__UI__LLM__0" data-role="connector">
+        <path d="M 211.05 604.64 L 882.83 604.64 Q 888.83 604.64, 888.83 598.64 L 888.83 489.57 Q 888.83 483.57, 894.83 483.57 L 1384.3 483.57" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__LLM__UI__0" data-role="connector">
+        <path d="M 1385.65 483.57 L 131.52 483.57 Q 125.52 483.57, 125.52 489.57 L 125.52 630.19" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__BRONZE__SILVER__0" data-role="connector">
+        <path d="M 852.83 137.8 L 852.83 196.45" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__SILVER__GOLD__0" data-role="connector">
+        <path d="M 852.83 267.6 L 852.83 326.25" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__EMB__VEC__0" data-role="connector">
+        <path d="M 1288.36 510.47 L 1288.36 631.33" class="m-path" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="m57b2d0__edge__LLM__VEC__0" data-role="connector">
+        <path d="M 1410.56 511.82 L 1410.56 631.33" class="m-path" marker-start="url(#m57b2d0__mk-arrow)" marker-end="url(#m57b2d0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-node--cylinder m-s0" id="m57b2d0__node__PDF" data-role="vertex">
+        <path d="M 49.94 89.99 L 49.94 115.81 A 75.58 5.54 0 0 0 201.11 115.81 L 201.11 89.99 Z" class="m-shape"/>
+        <ellipse cx="125.53" cy="89.99" rx="75.58" ry="5.54" class="m-shape"/>
+        <text x="125.53" y="108.43" class="m-label t-label" text-anchor="middle">📄 Regulatory PDFs</text>
+      </g>
+      <g class="m-node m-node--rect m-s1" id="m57b2d0__node__UI" data-role="vertex">
+        <rect x="40" y="577.74" width="171.05" height="53.8" class="m-shape"/>
+        <text x="125.53" y="604.64" class="m-label t-label" text-anchor="middle"><tspan x="125.53" dy="-8.45px">💻 Streamlit Front-End</tspan><tspan x="125.53" dy="16.9px">(Chat &amp; Citations)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s0" id="m57b2d0__node__LAND" data-role="vertex">
+        <rect x="358.88" y="76" width="198.08" height="53.8" class="m-shape"/>
+        <text x="457.92" y="102.9" class="m-label t-label" text-anchor="middle"><tspan x="457.92" dy="-8.45px">📂 Databricks Landing Area</tspan><tspan x="457.92" dy="16.9px">(Unity Catalog Volumes)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s2" id="m57b2d0__node__BRONZE" data-role="vertex">
+        <path d="M 767.29 78.47 L 767.29 127.33 A 85.54 10.47 0 0 0 938.37 127.33 L 938.37 78.47 Z" class="m-shape"/>
+        <ellipse cx="852.83" cy="78.47" rx="85.54" ry="10.47" class="m-shape"/>
+        <text x="852.83" y="113.37" class="m-label t-label" text-anchor="middle"><tspan x="852.83" dy="-8.45px">🥉 Bronze Layer</tspan><tspan x="852.83" dy="16.9px">Raw Binary / Metadata</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s3" id="m57b2d0__node__SILVER" data-role="vertex">
+        <path d="M 767.46 208.27 L 767.46 257.13 A 85.38 10.47 0 0 0 938.21 257.13 L 938.21 208.27 Z" class="m-shape"/>
+        <ellipse cx="852.83" cy="208.27" rx="85.38" ry="10.47" class="m-shape"/>
+        <text x="852.83" y="243.17" class="m-label t-label" text-anchor="middle"><tspan x="852.83" dy="-8.45px">🥈 Silver Layer</tspan><tspan x="852.83" dy="16.9px">Parsed &amp; Cleaned Text</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s4" id="m57b2d0__node__GOLD" data-role="vertex">
+        <path d="M 758.23 338.07 L 758.23 386.93 A 94.61 10.47 0 0 0 947.44 386.93 L 947.44 338.07 Z" class="m-shape"/>
+        <ellipse cx="852.83" cy="338.07" rx="94.61" ry="10.47" class="m-shape"/>
+        <text x="852.83" y="372.97" class="m-label t-label" text-anchor="middle"><tspan x="852.83" dy="-8.45px">🥇 Gold Layer</tspan><tspan x="852.83" dy="16.9px">Chunked Text + Metadata</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s5" id="m57b2d0__node__EMB" data-role="vertex">
+        <rect x="1148.71" y="456.67" width="196.95" height="53.8" class="m-shape"/>
+        <text x="1247.18" y="483.57" class="m-label t-label" text-anchor="middle"><tspan x="1247.18" dy="-8.45px">🧠 Embeddings Generation</tspan><tspan x="1247.18" dy="16.9px">(Foundation Model API)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s5" id="m57b2d0__node__LLM" data-role="vertex">
+        <rect x="1385.65" y="456.67" width="132.19" height="53.8" class="m-shape"/>
+        <text x="1451.75" y="483.57" class="m-label t-label" text-anchor="middle"><tspan x="1451.75" dy="-8.45px">🤖 LLM Endpoint</tspan><tspan x="1451.75" dy="16.9px">(Model Serving)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s5" id="m57b2d0__node__VEC" data-role="vertex">
+        <path d="M 1249.9 640.94 L 1249.9 689.8 A 99.56 10.47 0 0 0 1449.02 689.8 L 1449.02 640.94 Z" class="m-shape"/>
+        <ellipse cx="1349.46" cy="640.94" rx="99.56" ry="10.47" class="m-shape"/>
+        <text x="1349.46" y="675.84" class="m-label t-label" text-anchor="middle"><tspan x="1349.46" dy="-8.45px">🔍 Mosaic AI Vector Search</tspan><tspan x="1349.46" dy="16.9px">(Synced Delta Index)</tspan></text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="365.47" y="593.49" width="97.83" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="414.38" y="604.64" class="m-label t-edge" text-anchor="middle">1. User Question</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="39.8" y="500.65" width="171.44" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="125.52" y="511.8" class="m-label t-edge" text-anchor="middle">3. Grounded Answer + Sources</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1338.85" y="560.42" width="143.42" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1410.56" y="571.57" class="m-label t-edge" text-anchor="middle">2. Retrieve Top-K Chunks</text>
+      </g>
+    </g>
+  </g>
+</svg>
